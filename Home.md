@@ -32,7 +32,7 @@ there are no major releases planned between r26 and the 2024 LTS. r26 is the
 
 Release | Expected Release Date
 ------- | ---------------------
-Beta 1  | TBD
+Beta 1  | March 2024
 RC 1    | TBD
 Release | TBD
 

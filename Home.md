@@ -40,11 +40,11 @@ Release | TBD
 
 ### Current LTS Release
 
-[[r26b Changelog|Changelog-r26]]
+[[r26c Changelog|Changelog-r26]]
 
 ```gradle
 android {
-    ndkVersion "26.1.10909125"
+    ndkVersion "26.2.11394342"
 }
 ```
 
@@ -57,20 +57,20 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r26b-windows.zip">android-ndk-r26b-windows.zip</a></td>
-    <td>661624075</td>
-    <td>17453c61a59e848cffb8634f2c7b322417f1732e</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r26c-windows.zip">android-ndk-r26c-windows.zip</a></td>
+    <td>660158794</td>
+    <td>f8c8aa6135241954461b2e3629cada4722e13ee7</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r26b-darwin.dmg">android-ndk-r26b-darwin.dmg</a></td>
-    <td>1657011580</td>
-    <td>c30bdbc77c5bae2faf912591611640ac4d3c2331</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r26c-darwin.dmg">android-ndk-r26c-darwin.dmg</a></td>
+    <td>1655206097</td>
+    <td>9d86710c309c500aa0a918fa9902d9d72cca0889</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r26b-linux.zip">android-ndk-r26b-linux.zip</a></td>
-    <td>669320864</td>
-    <td>fdf33d9f6c1b3f16e5459d53a82c7d2201edbcc4</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r26c-linux.zip">android-ndk-r26c-linux.zip</a></td>
+    <td>668556021</td>
+    <td>7faebe2ebd3590518f326c82992603170f07c96e</td>
   </tr>
 </table>

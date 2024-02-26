@@ -24,17 +24,24 @@ are a possibility if the first beta does not meet our promotion criteria, but
 there will always be at least one of each. For details, see [NDK Release
 Process](/android/ndk/wiki/NDK-Release-Process).
 
-### NDK r27 (LTS)
-
-NDK r27 is the LTS release that will ship in 2024. Due to bandwidth constraints
-there are no major releases planned between r26 and the 2024 LTS. r26 is the
-2023 LTS so it will be supported at least until r27 ships.
+### NDK r27
 
 Release | Expected Release Date
 ------- | ---------------------
 Beta 1  | March 2024
 RC 1    | TBD
 Release | TBD
+
+### 2024 LTS
+
+The 2024 LTS will either be r27 or r28, but we haven't yet decided which. We
+will aim for a Q3 LTS release as usual, but depending on when r27 stabilizes we
+may end up with a late Q2 r27 LTS instead to avoid having the LTS too late in
+the year.
+
+The 2023 LTS (r26) was first released in September 2023, so it will remain
+supported until either September 2024 or the release of the 2024 LTS, whichever
+is later.
 
 ## Supported Downloads
 

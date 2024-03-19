@@ -28,16 +28,13 @@ Process](/android/ndk/wiki/NDK-Release-Process).
 
 Release | Expected Release Date
 ------- | ---------------------
-Beta 1  | March 2024
+Beta 1  | March/April 2024
 RC 1    | TBD
 Release | TBD
 
 ### 2024 LTS
 
-The 2024 LTS will either be r27 or r28, but we haven't yet decided which. We
-will aim for a Q3 LTS release as usual, but depending on when r27 stabilizes we
-may end up with a late Q2 r27 LTS instead to avoid having the LTS too late in
-the year.
+The 2024 LTS will either be r27.
 
 The 2023 LTS (r26) was first released in September 2023, so it will remain
 supported until either September 2024 or the release of the 2024 LTS, whichever

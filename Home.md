@@ -28,17 +28,17 @@ Process](/android/ndk/wiki/NDK-Release-Process).
 
 Release | Expected Release Date
 ------- | ---------------------
-Beta 1  | March/April 2024
+Beta 1  | Released!
 RC 1    | TBD
 Release | TBD
 
 ### 2024 LTS
 
-The 2024 LTS will either be r27.
+The 2024 LTS will be r27.
 
 The 2023 LTS (r26) was first released in September 2023, so it will remain
-supported until either September 2024 or the release of the 2024 LTS, whichever
-is later.
+supported until either September 2024 or the release of the NDK r27 (the 2024
+LTS), whichever is later.
 
 ## Supported Downloads
 
@@ -76,5 +76,42 @@ android {
     <td><a href="https://dl.google.com/android/repository/android-ndk-r26d-linux.zip">android-ndk-r26d-linux.zip</a></td>
     <td>668556491</td>
     <td>fcdad75a765a46a9cf6560353f480db251d14765</td>
+  </tr>
+</table>
+
+### Current beta release
+
+[[r27 beta 1 Changelog|Changelog-r27]]
+
+```gradle
+android {
+    ndkVersion "27.0.11718014-beta1"
+}
+```
+
+<table>
+  <tr>
+    <th>Platform</th>
+    <th>Package</th>
+    <th>Size (Bytes)</th>
+    <th>SHA1 Checksum</th>
+  </tr>
+  <tr>
+    <td>Windows</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27-beta1-windows.zip">android-ndk-r27-beta1-windows.zip</a></td>
+    <td>785017110</td>
+    <td>147b5b333cc57875e34b88ccd29efbe58963264d</td>
+  </tr>
+  <tr>
+    <td>macOS</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27-beta1-darwin.dmg">android-ndk-r27-beta1-darwin.dmg</a></td>
+    <td>926697037</td>
+    <td>168ceb5253fa77eacd6ac7c7b6597bd09a92981c</td>
+  </tr>
+  <tr>
+    <td>Linux</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27-beta1-linux.zip">android-ndk-r27-beta1-linux.zip</a></td>
+    <td>658958615</td>
+    <td>35a78f7544ccc72d8438d8ea2feb7f252a062abe</td>
   </tr>
 </table>

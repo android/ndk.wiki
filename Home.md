@@ -55,45 +55,6 @@ android {
   </tr>
 </table>
 
-### NDK r26d (2023 LTS)
-
-[[Supported|NDK-Release-Process]] until 2024-09-18
-
-[[Changelog|Changelog-r26]]
-
-```gradle
-android {
-    ndkVersion "26.3.11579264"
-}
-```
-
-<table>
-  <tr>
-    <th>Platform</th>
-    <th>Package</th>
-    <th>Size (Bytes)</th>
-    <th>SHA1 Checksum</th>
-  </tr>
-  <tr>
-    <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r26d-windows.zip">android-ndk-r26d-windows.zip</a></td>
-    <td>665022840</td>
-    <td>c7ea35ffe916082876611da1a6d5618d15430c29</td>
-  </tr>
-  <tr>
-    <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r26d-darwin.dmg">android-ndk-r26d-darwin.dmg</a></td>
-    <td>1655224062</td>
-    <td>703100c3d721b04e09f02f3fddc5f1f5ced28b10</td>
-  </tr>
-  <tr>
-    <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r26d-linux.zip">android-ndk-r26d-linux.zip</a></td>
-    <td>668556491</td>
-    <td>fcdad75a765a46a9cf6560353f480db251d14765</td>
-  </tr>
-</table>
-
 ## Release schedule
 
 The NDK releases on a roughly quarterly basis. One release a year is designated

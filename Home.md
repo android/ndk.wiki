@@ -55,7 +55,7 @@ android {
   </tr>
 </table>
 
-### NDK r27 beta 1
+### NDK r28 beta 1
 
 [[Supported|NDK-Release-Process]] until NDK r29 is released
 

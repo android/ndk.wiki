@@ -55,6 +55,45 @@ android {
   </tr>
 </table>
 
+### NDK r27 beta 1
+
+[[Supported|NDK-Release-Process]] until NDK r29 is released
+
+[[Changelog|Changelog-r28]]
+
+```gradle
+android {
+    ndkVersion "28.0.12433566"
+}
+```
+
+<table>
+  <tr>
+    <th>Platform</th>
+    <th>Package</th>
+    <th>Size (Bytes)</th>
+    <th>SHA1 Checksum</th>
+  </tr>
+  <tr>
+    <td>Windows</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta1-windows.zip">android-ndk-r28-beta1-windows.zip</a></td>
+    <td>746848976</td>
+    <td>97328457d44dceae79f1cf488684419e0fec851a</td>
+  </tr>
+  <tr>
+    <td>macOS</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta1-darwin.dmg">android-ndk-r28-beta1-darwin.dmg</a></td>
+    <td>892872146</td>
+    <td>f51c4f49d6576106fb20b22b51694208c3157cff</td>
+  </tr>
+  <tr>
+    <td>Linux</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta1-linux.zip">android-ndk-r28-beta1-linux.zip</a></td>
+    <td>626833250</td>
+    <td>92dd6d941340624c4fc702ebc7e7cbd6faeb703d</td>
+  </tr>
+</table>
+
 ## Release schedule
 
 The NDK releases on a roughly quarterly basis. One release a year is designated
@@ -69,6 +108,7 @@ there will always be at least one of each. For details, see
 
 | Release | Expected Release Date |
 | ------- | --------------------- |
-| Beta 1  | September 2024        |
-| RC 1    | TBD                   |
+| Beta 1  | Released!             |
+| Beta 2  | TBD, may not happen   |
+| RC 1    | Oct/Nov 2024          |
 | Release | TBD                   |

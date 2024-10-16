@@ -24,7 +24,7 @@ pre-releases.
 
 ```gradle
 android {
-    ndkVersion "27.1.12297006"
+    ndkVersion "27.2.12479018"
 }
 ```
 
@@ -37,21 +37,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27b-windows.zip">android-ndk-r27b-windows.zip</a></td>
-    <td>781495902</td>
-    <td>3bb7efc850cd0af7707854b7e0d5c3b6a7153703</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27c-windows.zip">android-ndk-r27c-windows.zip</a></td>
+    <td>781511249</td>
+    <td>ac5f7762764b1f15341094e148ad4f847d050c38</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27b-darwin.dmg">android-ndk-r27b-darwin.dmg</a></td>
-    <td>921211770</td>
-    <td>f8979ac0060742045209c742367f6bf5b88df796</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27c-darwin.dmg">android-ndk-r27c-darwin.dmg</a></td>
+    <td>921212233</td>
+    <td>04d8c43eb4e884c4b16bbf7733ac9179a13b7b20</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27b-linux.zip">android-ndk-r27b-linux.zip</a></td>
-    <td>663976775</td>
-    <td>6fc476b2e57d7c01ac0c95817746b927035b9749</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27c-linux.zip">android-ndk-r27c-linux.zip</a></td>
+    <td>663987688</td>
+    <td>090e8083a715fdb1a3e402d0763c388abb03fb4e</td>
   </tr>
 </table>
 

@@ -16,7 +16,7 @@ pre-releases.
 [android-ndk-announce@googlegroups.com]:
   https://groups.google.com/g/android-ndk-announce
 
-### NDK r27b (2024 LTS)
+### NDK r27c (2024 LTS)
 
 [[Supported|NDK-Release-Process]] until at least 2025-07-16
 

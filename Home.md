@@ -109,6 +109,5 @@ there will always be at least one of each. For details, see
 | Release | Expected Release Date |
 | ------- | --------------------- |
 | Beta 1  | Released!             |
-| Beta 2  | TBD, may not happen   |
-| RC 1    | Oct/Nov 2024          |
-| Release | TBD                   |
+| RC 1    | Nov 2024              |
+| Release | Jan 2025              |

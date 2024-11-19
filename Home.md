@@ -55,7 +55,7 @@ android {
   </tr>
 </table>
 
-### NDK r28 beta 1
+### NDK r28 RC 1
 
 [[Supported|NDK-Release-Process]] until NDK r29 is released
 
@@ -63,7 +63,7 @@ android {
 
 ```gradle
 android {
-    ndkVersion "28.0.12433566"
+    ndkVersion "28.0.12674087"
 }
 ```
 
@@ -76,21 +76,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta1-windows.zip">android-ndk-r28-beta1-windows.zip</a></td>
-    <td>746848976</td>
-    <td>97328457d44dceae79f1cf488684419e0fec851a</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta2-windows.zip">android-ndk-r28-beta2-windows.zip</a></td>
+    <td>746919470</td>
+    <td>410a9863a8c2559bd4bb1f29517ea525c41859ab</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta1-darwin.dmg">android-ndk-r28-beta1-darwin.dmg</a></td>
-    <td>892872146</td>
-    <td>f51c4f49d6576106fb20b22b51694208c3157cff</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta2-darwin.dmg">android-ndk-r28-beta2-darwin.dmg</a></td>
+    <td>1043488886</td>
+    <td>55cd6fdfb4c69866841650f1b25043643d1ee43f</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta1-linux.zip">android-ndk-r28-beta1-linux.zip</a></td>
-    <td>626833250</td>
-    <td>92dd6d941340624c4fc702ebc7e7cbd6faeb703d</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta2-linux.zip">android-ndk-r28-beta2-linux.zip</a></td>
+    <td>721452166</td>
+    <td>4b901eeb50a76ba521e4eb1e611cb43658b54440</td>
   </tr>
 </table>
 
@@ -109,5 +109,5 @@ there will always be at least one of each. For details, see
 | Release | Expected Release Date |
 | ------- | --------------------- |
 | Beta 1  | Released!             |
-| RC 1    | Nov 2024              |
+| RC 1    | Released!             |
 | Release | Jan 2025              |

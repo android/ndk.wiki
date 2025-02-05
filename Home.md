@@ -55,7 +55,7 @@ android {
   </tr>
 </table>
 
-### NDK r28 RC 2
+### NDK r28
 
 [[Supported|NDK-Release-Process]] until NDK r29 is released
 
@@ -63,7 +63,7 @@ android {
 
 ```gradle
 android {
-    ndkVersion "28.0.12916984-rc2"
+    ndkVersion "28.0.13004108"
 }
 ```
 
@@ -76,21 +76,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta3-windows.zip">android-ndk-r28-beta3-windows.zip</a></td>
-    <td>749041370</td>
-    <td>72e641edd8ef24b7b3c4935ac0b0340d87251450</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-windows.zip">android-ndk-r28-windows.zip</a></td>
+    <td>748943210</td>
+    <td>f79a00c721dc5c15b2bf093d7bb2af96496a42b2</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta3-darwin.dmg">android-ndk-r28-beta3-darwin.dmg</a></td>
-    <td>1047255644</td>
-    <td>d6158946def7554a999839e9530c8087d9339d7f</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-darwin.dmg">android-ndk-r28-darwin.dmg</a></td>
+    <td>1047230704</td>
+    <td>ee3fbd3fc29b2133990aeb352494ac63e114c53e</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-beta3-linux.zip">android-ndk-r28-beta3-linux.zip</a></td>
-    <td>723256962</td>
-    <td>69348e24577122339b3996d2ef1ac4e6f7f5d627</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-linux.zip">android-ndk-r28-linux.zip</a></td>
+    <td>723148067</td>
+    <td>894f469c5192a116d21f412de27966140a530ebc</td>
   </tr>
 </table>
 

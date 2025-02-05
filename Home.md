@@ -104,10 +104,10 @@ are a possibility if the first beta does not meet our promotion criteria, but
 there will always be at least one of each. For details, see
 [NDK Release Process](/android/ndk/wiki/NDK-Release-Process).
 
-### NDK r28
+### NDK r29
 
 | Release | Expected Release Date |
 | ------- | --------------------- |
-| Beta 1  | Released!             |
-| RC 1    | Released!             |
-| Release | Jan 2025              |
+| Beta 1  | February 2025         |
+| RC 1    | TBD                   |
+| Release | TBD                   |

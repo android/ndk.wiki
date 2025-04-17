@@ -63,7 +63,7 @@ android {
 
 ```gradle
 android {
-    ndkVersion "28.0.13004108"
+    ndkVersion "28.1.13356709"
 }
 ```
 
@@ -76,21 +76,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-windows.zip">android-ndk-r28-windows.zip</a></td>
-    <td>748943210</td>
-    <td>f79a00c721dc5c15b2bf093d7bb2af96496a42b2</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28b-windows.zip">android-ndk-r28b-windows.zip</a></td>
+    <td>748117965</td>
+    <td>c7d82072807fcabbd6ee356476761d8729307185</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-darwin.dmg">android-ndk-r28-darwin.dmg</a></td>
-    <td>1047230704</td>
-    <td>ee3fbd3fc29b2133990aeb352494ac63e114c53e</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28b-darwin.dmg">android-ndk-r28b-darwin.dmg</a></td>
+    <td>1046233044</td>
+    <td>e6ea8af729119680b22ee524e5b0569a1ae11525</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28-linux.zip">android-ndk-r28-linux.zip</a></td>
-    <td>723148067</td>
-    <td>894f469c5192a116d21f412de27966140a530ebc</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r28b-linux.zip">android-ndk-r28b-linux.zip</a></td>
+    <td>722264879</td>
+    <td>f574d3165405bd59ffc5edaadac02689075a729f</td>
   </tr>
 </table>
 

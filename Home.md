@@ -102,7 +102,7 @@ android {
 
 ```gradle
 android {
-    ndkVersion "29.0.13113456"
+    ndkVersion "29.0.13599879"
 }
 ```
 
@@ -115,21 +115,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta1-windows.zip">android-ndk-r29-beta1-windows.zip</a></td>
-    <td>821548547</td>
-    <td>90347ffa01dd1833b9ff116865958976fd66c264</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta2-windows.zip">android-ndk-r29-beta2-windows.zip</a></td>
+    <td>821169899</td>
+    <td>59b665f7506f1079771393f2c90f3cb29817ecfb</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta1-darwin.dmg">android-ndk-r29-beta1-darwin.dmg</a></td>
-    <td>1131541755</td>
-    <td>b3a8e0d8147de981478c8edefe4036440910ee46</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta2-darwin.dmg">android-ndk-r29-beta2-darwin.dmg</a></td>
+    <td>1131839335</td>
+    <td>39c72b0aaaa4c5202d355483535e2b4f4375d10a</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta1-linux.zip">android-ndk-r29-beta1-linux.zip</a></td>
-    <td>773995428</td>
-    <td>ec2d8801e42009edf66be853c1bab9ba216378f9</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta2-linux.zip">android-ndk-r29-beta2-linux.zip</a></td>
+    <td>773244047</td>
+    <td>06c29d6764526fb51407d08fcead41247ddd3b70</td>
   </tr>
 </table>
 
@@ -148,6 +148,6 @@ there will always be at least one of each. For details, see
 | Release | Expected Release Date |
 | ------- | --------------------- |
 | Beta 1  | Released!             |
-| Beta 2  | TBD                   |
-| RC 1    | TBD                   |
-| Release | TBD                   |
+| Beta 2  | Released!             |
+| RC 1    | July 2025             |
+| Release | August 2025           |

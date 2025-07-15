@@ -16,7 +16,7 @@ pre-releases.
 [android-ndk-announce@googlegroups.com]:
   https://groups.google.com/g/android-ndk-announce
 
-### NDK r27c (2024 LTS)
+### NDK r27d (2024 LTS)
 
 [[Supported|NDK-Release-Process]] until at least 2025-07-16
 
@@ -24,7 +24,7 @@ pre-releases.
 
 ```gradle
 android {
-    ndkVersion "27.2.12479018"
+    ndkVersion "27.3.13750724"
 }
 ```
 
@@ -37,21 +37,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27c-windows.zip">android-ndk-r27c-windows.zip</a></td>
-    <td>781511249</td>
-    <td>ac5f7762764b1f15341094e148ad4f847d050c38</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-windows.zip">android-ndk-r27d-windows.zip</a></td>
+    <td>781506724</td>
+    <td>56607cbccd3642d4a1991f6bb3114a00f884f426</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27c-darwin.dmg">android-ndk-r27c-darwin.dmg</a></td>
-    <td>921212233</td>
-    <td>04d8c43eb4e884c4b16bbf7733ac9179a13b7b20</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-darwin.dmg">android-ndk-r27d-darwin.dmg</a></td>
+    <td>924374593</td>
+    <td>80f11292080fab4e869799f1d23caa88dcf3c709</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27c-linux.zip">android-ndk-r27c-linux.zip</a></td>
-    <td>663987688</td>
-    <td>090e8083a715fdb1a3e402d0763c388abb03fb4e</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-linux.zip">android-ndk-r27d-linux.zip</a></td>
+    <td>663956036</td>
+    <td>22105e410cf29afcf163760cc95522b9fb981121</td>
   </tr>
 </table>
 

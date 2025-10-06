@@ -18,7 +18,7 @@ pre-releases.
 
 ### NDK r27d (2024 LTS)
 
-[[Supported|NDK-Release-Process]] until at least 2025-07-16
+[[Supported|NDK-Release-Process]] until r30 is released
 
 [[Changelog|Changelog-r27]]
 
@@ -55,45 +55,6 @@ android {
   </tr>
 </table>
 
-### NDK r28
-
-[[Supported|NDK-Release-Process]] until NDK r29 is released
-
-[[Changelog|Changelog-r28]]
-
-```gradle
-android {
-    ndkVersion "28.2.13676358"
-}
-```
-
-<table>
-  <tr>
-    <th>Platform</th>
-    <th>Package</th>
-    <th>Size (Bytes)</th>
-    <th>SHA1 Checksum</th>
-  </tr>
-  <tr>
-    <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28c-windows.zip">android-ndk-r28c-windows.zip</a></td>
-    <td>748118221</td>
-    <td>086bba43ff2f5eb0e387b15c8278bb4e0d89ba1d</td>
-  </tr>
-  <tr>
-    <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28c-darwin.dmg">android-ndk-r28c-darwin.dmg</a></td>
-    <td>1049465798</td>
-    <td>60e8efb121aa7ce9857afbffa17b2da4c37b515a</td>
-  </tr>
-  <tr>
-    <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r28c-linux.zip">android-ndk-r28c-linux.zip</a></td>
-    <td>722261334</td>
-    <td>a7b54a5de87fecd125a17d54f73c446199e72a64</td>
-  </tr>
-</table>
-
 ### NDK r29
 
 [[Supported|NDK-Release-Process]] until NDK r30 is released
@@ -102,7 +63,7 @@ android {
 
 ```gradle
 android {
-    ndkVersion "29.0.14033849"
+    ndkVersion "29.0.14206865"
 }
 ```
 
@@ -115,21 +76,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta4-windows.zip">android-ndk-r29-beta4-windows.zip</a></td>
-    <td>833962952</td>
-    <td>c99b0f02915cd47ba1b64f4ab3f0daf02281a9c7</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-windows.zip">android-ndk-r29-windows.zip</a></td>
+    <td>833850862</td>
+    <td>ab3bb30fbb9e6903666d60c55d11e78b04e07472</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta4-darwin.dmg">android-ndk-r29-beta4-darwin.dmg</a></td>
-    <td>1156307084</td>
-    <td>ee3e9914407dd40887b9fdac15cc70853cf16ac0</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-darwin.dmg">android-ndk-r29-darwin.dmg</a></td>
+    <td>1156294030</td>
+    <td>0eecb29cfe791e039740e2a8bcf0af02b7132bd8</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-beta4-linux.zip">android-ndk-r29-beta4-linux.zip</a></td>
-    <td>783674133</td>
-    <td>ecba553458e222a7c9b24945a3690e80a4730104</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-linux.zip">android-ndk-r29-linux.zip</a></td>
+    <td>783549481</td>
+    <td>87e2bb7e9be5d6a1c6cdf5ec40dd4e0c6d07c30b</td>
   </tr>
 </table>
 
@@ -143,12 +104,10 @@ are a possibility if the first beta does not meet our promotion criteria, but
 there will always be at least one of each. For details, see
 [NDK Release Process](/android/ndk/wiki/NDK-Release-Process).
 
-### NDK r29
+### NDK r30
 
 | Release | Expected Release Date |
 | ------- | --------------------- |
-| Beta 1  | Released!             |
-| Beta 2  | Released!             |
-| Beta 3  | Released!             |
-| RC 1    | Released!             |
-| Release | October 2025          |
+| Beta 1  | TBD                   |
+| RC 1    | TBD                   |
+| Release | TBD                   |

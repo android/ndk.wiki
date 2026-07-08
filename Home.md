@@ -94,15 +94,15 @@ android {
   </tr>
 </table>
 
-### NDK r30 beta 1
+### NDK r30 beta 2
 
-[[Supported|NDK-Release-Process]] until NDK r30 beta 2 is released
+[[Supported|NDK-Release-Process]] until NDK r30 rc1 is released
 
 [[Changelog|Changelog-r30]]
 
 ```gradle
 android {
-    ndkVersion "30.0.14608247"
+    ndkVersion "30.0.15729638"
 }
 ```
 <table>
@@ -114,21 +114,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta1-windows.zip">android-ndk-r30-beta1-windows.zip</a></td>
-    <td>714361038</td>
-    <td>ec410335aac74d182b369a62c18079187b191149</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta2-windows.zip">android-ndk-r30-beta2-windows.zip</a></td>
+    <td>727029070</td>
+    <td>5b5e308db4cfd7a51f5524f464dedec20682b5ed</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta1-darwin.dmg">android-ndk-r30-beta1-darwin.dmg</a></td>
-    <td>1041159992</td>
-    <td>a6ba7993fac6b8a8940a5af687bee8357d869bf2</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta2-darwin.dmg">android-ndk-r30-beta2-darwin.dmg</a></td>
+    <td>1071947863</td>
+    <td>0efa8b1a835abba43bc4dfa2a000d81efe7e355e</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta1-linux.zip">android-ndk-r30-beta1-linux.zip</a></td>
-    <td>713550176</td>
-    <td>26b746e5a1e7ac3371f2a862a2f52a7c0740aa8a</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta2-linux.zip">android-ndk-r30-beta2-linux.zip</a></td>
+    <td>737229785</td>
+    <td>069427047d18cc6e44369cd7b8e711bfc2c7a3b5</td>
   </tr>
 </table>
 
@@ -147,5 +147,6 @@ there will always be at least one of each. For details, see
 | Release | Expected Release Date |
 | ------- | --------------------- |
 | Beta 1  | Mar 19, 2026          |
+| Beta 2  | Jul 8, 2026          |
 | RC 1    | TBD                   |
 | Release | TBD                   |

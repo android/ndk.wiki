@@ -94,15 +94,15 @@ android {
   </tr>
 </table>
 
-### NDK r30 beta 2
+### NDK r30 rc1
 
-[[Supported|NDK-Release-Process]] until NDK r30 rc1 is released
+[[Supported|NDK-Release-Process]] until NDK r30 is released
 
 [[Changelog|Changelog-r30]]
 
 ```gradle
 android {
-    ndkVersion "30.0.15729638"
+    ndkVersion "30.0.16138531"
 }
 ```
 <table>
@@ -114,21 +114,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta2-windows.zip">android-ndk-r30-beta2-windows.zip</a></td>
-    <td>727029070</td>
-    <td>5b5e308db4cfd7a51f5524f464dedec20682b5ed</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta3-windows.zip">android-ndk-r30-beta3-windows.zip</a></td>
+    <td>728090945</td>
+    <td>b89c9a0d141382a8311669a01db4af88b4067a8d</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta2-darwin.dmg">android-ndk-r30-beta2-darwin.dmg</a></td>
-    <td>1071947863</td>
-    <td>0efa8b1a835abba43bc4dfa2a000d81efe7e355e</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta3-darwin.dmg">android-ndk-r30-beta3-darwin.dmg</a></td>
+    <td>1073208771</td>
+    <td>4de0d5905ef7ba1dcc5f104e3bb2f3b00dc7ee22</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta2-linux.zip">android-ndk-r30-beta2-linux.zip</a></td>
-    <td>737229785</td>
-    <td>069427047d18cc6e44369cd7b8e711bfc2c7a3b5</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta3-linux.zip">android-ndk-r30-beta3-linux.zip</a></td>
+    <td>738755979</td>
+    <td>f66e852ac01a57f74bcf6fd96dcea04dda5ea392</td>
   </tr>
 </table>
 
@@ -147,6 +147,6 @@ there will always be at least one of each. For details, see
 | Release | Expected Release Date |
 | ------- | --------------------- |
 | Beta 1  | Mar 19, 2026          |
-| Beta 2  | Jul 8, 2026          |
-| RC 1    | TBD                   |
+| Beta 2  | Jul 8, 2026           |
+| RC 1    | Aug 24, 2026          |
 | Release | TBD                   |

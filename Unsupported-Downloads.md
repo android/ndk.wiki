@@ -1,6 +1,6 @@
 **Note: these obsolete versions of the NDK are no longer supported. Use a [current release](/android/ndk/wiki) instead.**
 
-### NDK r29
+### r29
 
 [[Changelog|Changelog-r29]]
 
@@ -74,7 +74,7 @@ android {
   </tr>
 </table>
 
-### NDK r27d
+### r27d
 
 [[Changelog|Changelog-r27]]
 

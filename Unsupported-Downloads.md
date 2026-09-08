@@ -1,5 +1,42 @@
 **Note: these obsolete versions of the NDK are no longer supported. Use a [current release](/android/ndk/wiki) instead.**
 
+### NDK r29
+
+[[Changelog|Changelog-r29]]
+
+```gradle
+android {
+    ndkVersion "29.0.14206865"
+}
+```
+
+<table>
+  <tr>
+    <th>Platform</th>
+    <th>Package</th>
+    <th>Size (Bytes)</th>
+    <th>SHA1 Checksum</th>
+  </tr>
+  <tr>
+    <td>Windows</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-windows.zip">android-ndk-r29-windows.zip</a></td>
+    <td>833850862</td>
+    <td>ab3bb30fbb9e6903666d60c55d11e78b04e07472</td>
+  </tr>
+  <tr>
+    <td>macOS</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-darwin.dmg">android-ndk-r29-darwin.dmg</a></td>
+    <td>1156294030</td>
+    <td>0eecb29cfe791e039740e2a8bcf0af02b7132bd8</td>
+  </tr>
+  <tr>
+    <td>Linux</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-linux.zip">android-ndk-r29-linux.zip</a></td>
+    <td>783549481</td>
+    <td>87e2bb7e9be5d6a1c6cdf5ec40dd4e0c6d07c30b</td>
+  </tr>
+</table>
+
 ### r28c
 
 [[Changelog|Changelog-r28]]
@@ -34,6 +71,43 @@ android {
     <td><a href="https://dl.google.com/android/repository/android-ndk-r28c-linux.zip">android-ndk-r28c-linux.zip</a></td>
     <td>722261334</td>
     <td>a7b54a5de87fecd125a17d54f73c446199e72a64</td>
+  </tr>
+</table>
+
+### NDK r27d
+
+[[Changelog|Changelog-r27]]
+
+```gradle
+android {
+    ndkVersion "27.3.13750724"
+}
+```
+
+<table>
+  <tr>
+    <th>Platform</th>
+    <th>Package</th>
+    <th>Size (Bytes)</th>
+    <th>SHA1 Checksum</th>
+  </tr>
+  <tr>
+    <td>Windows</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-windows.zip">android-ndk-r27d-windows.zip</a></td>
+    <td>781506724</td>
+    <td>56607cbccd3642d4a1991f6bb3114a00f884f426</td>
+  </tr>
+  <tr>
+    <td>macOS</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-darwin.dmg">android-ndk-r27d-darwin.dmg</a></td>
+    <td>924374593</td>
+    <td>80f11292080fab4e869799f1d23caa88dcf3c709</td>
+  </tr>
+  <tr>
+    <td>Linux</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-linux.zip">android-ndk-r27d-linux.zip</a></td>
+    <td>663956036</td>
+    <td>22105e410cf29afcf163760cc95522b9fb981121</td>
   </tr>
 </table>
 

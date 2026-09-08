@@ -16,93 +16,15 @@ pre-releases.
 [android-ndk-announce@googlegroups.com]:
   https://groups.google.com/g/android-ndk-announce
 
-### NDK r27d (2024 LTS)
+### NDK r30 (2026 LTS)
 
-[[Supported|NDK-Release-Process]] until r30 is released
-
-[[Changelog|Changelog-r27]]
-
-```gradle
-android {
-    ndkVersion "27.3.13750724"
-}
-```
-
-<table>
-  <tr>
-    <th>Platform</th>
-    <th>Package</th>
-    <th>Size (Bytes)</th>
-    <th>SHA1 Checksum</th>
-  </tr>
-  <tr>
-    <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-windows.zip">android-ndk-r27d-windows.zip</a></td>
-    <td>781506724</td>
-    <td>56607cbccd3642d4a1991f6bb3114a00f884f426</td>
-  </tr>
-  <tr>
-    <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-darwin.dmg">android-ndk-r27d-darwin.dmg</a></td>
-    <td>924374593</td>
-    <td>80f11292080fab4e869799f1d23caa88dcf3c709</td>
-  </tr>
-  <tr>
-    <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r27d-linux.zip">android-ndk-r27d-linux.zip</a></td>
-    <td>663956036</td>
-    <td>22105e410cf29afcf163760cc95522b9fb981121</td>
-  </tr>
-</table>
-
-### NDK r29
-
-[[Supported|NDK-Release-Process]] until NDK r30 is released
-
-[[Changelog|Changelog-r29]]
-
-```gradle
-android {
-    ndkVersion "29.0.14206865"
-}
-```
-
-<table>
-  <tr>
-    <th>Platform</th>
-    <th>Package</th>
-    <th>Size (Bytes)</th>
-    <th>SHA1 Checksum</th>
-  </tr>
-  <tr>
-    <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-windows.zip">android-ndk-r29-windows.zip</a></td>
-    <td>833850862</td>
-    <td>ab3bb30fbb9e6903666d60c55d11e78b04e07472</td>
-  </tr>
-  <tr>
-    <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-darwin.dmg">android-ndk-r29-darwin.dmg</a></td>
-    <td>1156294030</td>
-    <td>0eecb29cfe791e039740e2a8bcf0af02b7132bd8</td>
-  </tr>
-  <tr>
-    <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r29-linux.zip">android-ndk-r29-linux.zip</a></td>
-    <td>783549481</td>
-    <td>87e2bb7e9be5d6a1c6cdf5ec40dd4e0c6d07c30b</td>
-  </tr>
-</table>
-
-### NDK r30 rc1
-
-[[Supported|NDK-Release-Process]] until NDK r30 is released
+[[Supported|NDK-Release-Process]] until NDK r32 is released
 
 [[Changelog|Changelog-r30]]
 
 ```gradle
 android {
-    ndkVersion "30.0.16138531"
+    ndkVersion "30.0.16248370"
 }
 ```
 <table>
@@ -114,21 +36,21 @@ android {
   </tr>
   <tr>
     <td>Windows</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta3-windows.zip">android-ndk-r30-beta3-windows.zip</a></td>
-    <td>728090945</td>
-    <td>b89c9a0d141382a8311669a01db4af88b4067a8d</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-windows.zip">android-ndk-r30-windows.zip</a></td>
+    <td>727980788</td>
+    <td>9bf167a1985fa7d4a036186b78f702eab9179408</td>
   </tr>
   <tr>
     <td>macOS</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta3-darwin.dmg">android-ndk-r30-beta3-darwin.dmg</a></td>
-    <td>1073208771</td>
-    <td>4de0d5905ef7ba1dcc5f104e3bb2f3b00dc7ee22</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-darwin.dmg">android-ndk-r30-darwin.dmg</a></td>
+    <td>1072970961</td>
+    <td>48591224b6657f46eebbc9d95d4af09bbed8d107</td>
   </tr>
   <tr>
     <td>Linux</td>
-    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-beta3-linux.zip">android-ndk-r30-beta3-linux.zip</a></td>
-    <td>738755979</td>
-    <td>f66e852ac01a57f74bcf6fd96dcea04dda5ea392</td>
+    <td><a href="https://dl.google.com/android/repository/android-ndk-r30-linux.zip">android-ndk-r30-linux.zip</a></td>
+    <td>738633529</td>
+    <td>5107f898313790e449e87eee2183d9a20602dee9</td>
   </tr>
 </table>
 
@@ -149,4 +71,4 @@ there will always be at least one of each. For details, see
 | Beta 1  | Mar 19, 2026          |
 | Beta 2  | Jul 8, 2026           |
 | RC 1    | Aug 24, 2026          |
-| Release | TBD                   |
+| Release | Sep 8, 2026           |

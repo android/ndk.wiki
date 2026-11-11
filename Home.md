@@ -56,19 +56,20 @@ android {
 
 ## Release schedule
 
-The NDK releases on a roughly quarterly basis. One release a year is designated
+The NDK releases on a roughly semiannual basis. One release a year is designated
 as a Long Term Support (LTS) release that will receive backports until the next
 LTS is released. Each version is first released as a beta and then a release
 candidate before being shipped to stable. Multiple betas and release candidates
 are a possibility if the first beta does not meet our promotion criteria, but
-there will always be at least one of each. For details, see
+there will always be at least one of each. We provide an expected release date
+which is the goal dates of the next NDK. For details, see
 [NDK Release Process](/android/ndk/wiki/NDK-Release-Process).
 
-### NDK r30
+### NDK r31
 
 | Release | Expected Release Date |
 | ------- | --------------------- |
-| Beta 1  | Mar 19, 2026          |
-| Beta 2  | Jul 8, 2026           |
-| RC 1    | Aug 24, 2026          |
-| Release | Sep 8, 2026           |
+| Beta 1  | Nov 30, 2026          |
+| Beta 2  | TBD                   |
+| RC 1    | TBD                   |
+| Release | TBD                   |
